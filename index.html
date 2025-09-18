@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Amazing Website</title>
+  <link rel="stylesheet" href="style/style.css"/>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <nav>
+      <div class="logo">Amazing Site</div>
+      <div id="menu-toggle">&#9776;</div>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="hero">
+    <div class="hero-content fade-in">
+      <h1>We Build Amazing Websites</h1>
+      <p>Creative, responsive, and user-friendly digital solutions.</p>
+      <a href="#services" class="btn">Discover More</a>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="about fade-in">
+    <div class="container">
+      <h2>About Us</h2>
+      <p>We’re a team of developers and designers dedicated to crafting interactive experiences. Our passion is turning your vision into reality.</p>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="services fade-in">
+    <div class="container">
+      <h2>Our Services</h2>
+      <div class="service-grid">
+        <div class="service">
+          <h3>🌐 Web Development</h3>
+          <p>Modern, responsive websites tailored to your brand.</p>
+        </div>
+        <div class="service">
+          <h3>📱 App Design</h3>
+          <p>Intuitive mobile apps with clean user interfaces.</p>
+        </div>
+        <div class="service">
+          <h3>📈 Digital Strategy</h3>
+          <p>Smart campaigns that boost growth and visibility.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio -->
+  <section id="portfolio" class="portfolio fade-in">
+    <div class="container">
+      <h2>Our Work</h2>
+      <div class="portfolio-grid">
+        <img src="https://picsum.photos/400/300?random=1" alt="Project 1"/>
+        <img src="https://picsum.photos/400/300?random=2" alt="Project 2"/>
+        <img src="https://picsum.photos/400/300?random=3" alt="Project 3"/>
+        <img src="https://picsum.photos/400/300?random=4" alt="Project 4"/>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="contact fade-in">
+    <div class="container">
+      <h2>Contact Us</h2>
+      <form id="contact-form">
+        <input type="text" placeholder="Your Name" required/>
+        <input type="email" placeholder="Your Email" required/>
+        <textarea placeholder="Your Message" rows="5" required></textarea>
+        <button type="submit" class="btn">Send</button>
+      </form>
+      <p id="form-message"></p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Amazing Site. Built with ❤️ and creativity.</p>
+  </footer>
+
+  <!-- Script -->
+  <script defer src="script/script.js"></script>
+</body>
+</html>
